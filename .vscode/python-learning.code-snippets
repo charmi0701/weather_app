@@ -1,0 +1,36 @@
+{
+  "Inheritance definition": {
+    "prefix": "inheritance",
+    "body": [
+      "# Inheritance is an object-oriented programming concept where a child class gets attributes and methods from a parent class.",
+      "# It helps reuse and extend existing code.",
+      "class ${1:ChildClass}(${2:ParentClass}):",
+      "    pass"
+    ],
+    "description": "Explain inheritance and insert a small Python class example"
+  },
+  "Class definition": {
+    "prefix": "classdef",
+    "body": [
+      "# A class is a blueprint for creating objects.",
+      "class ${1:ClassName}:",
+      "    def __init__(self, ${2:name}):",
+      "        self.${2:name} = ${2:name}"
+    ],
+    "description": "Definition and starter example for a Python class"
+  },
+  "Polymorphism definition": {
+    "prefix": "polymorphism",
+    "body": [
+      "# Polymorphism means different classes can use methods with the same name, each with its own behavior."
+    ],
+    "description": "Definition of polymorphism"
+  },
+  "Encapsulation definition": {
+    "prefix": "encapsulation",
+    "body": [
+      "# Encapsulation bundles data and methods together and controls how an object's data is accessed."
+    ],
+    "description": "Definition of encapsulation"
+  }
+}

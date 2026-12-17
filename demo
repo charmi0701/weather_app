@@ -1,0 +1,33 @@
+myenv is our virtual environment
+pip is tool use to install library
+activate
+two types of path absolute root : start from the root
+and relative path : such path remaining path called thiat  like after weather app myenv scripts activate
+. meand cuurent folders 
+stream lit  is library wherre create web interface  js for frontednd and python also frontend
+green color virtual environment is active
+
+deactivate commant use
+import load this library 
+passing the value keryword
+
+
+if(st.button('fetch weather data')): we write also ==true
+
+REQUEST GET METHOD AND POST METHOD IN GET METHOD WE INSERT
+
+print response 200 ok erroe
+response.json() it is extracting json data parsing data 
+   print(response)
+ 
+in here data is format in dictionary
+
+list [{},{}]
+gridd
+
+import and from  import 
+from import sav more of the space
+which folder has maximum size
+=> all model library are install in those foldet it is max size
+and also requriments txt file
+major num lack num  patch num3.5.1: version number
